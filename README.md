@@ -1,4 +1,4 @@
-## Hello! I am Alausa Oluwaseun, a Principal Cloud Network and DevSecOps Engineer focused on high-availability cloud networking, security, and infrastructure automation at scale.
+### Hello! I am Oluwaseun Alausa, a Principal Cloud Network and DevSecOps Engineer focused on high-availability cloud networking, security, and infrastructure automation at scale.
 
 I build and secure the core systems that other teams depend on. Multi-account architecture across AWS, advanced serverless governance with Step Functions and Lambda, and scalable GitOps infrastructure. The goal is to keep enterprise systems predictable and cost-optimised: recently designed a self-scaling GitLab CI execution plane with GitLab AutoScaler and a Docker executor, leveraging AWS Spot Instances for Worker nodes, which cut compute costs by 65%.
 
