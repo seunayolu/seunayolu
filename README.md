@@ -1,4 +1,4 @@
-# Hello! I am Alausa Oluwaseun, a Principal Cloud Network and DevSecOps Engineer focused on high-availability cloud networking, security, and infrastructure automation at scale.
+## Hello! I am Alausa Oluwaseun, a Principal Cloud Network and DevSecOps Engineer focused on high-availability cloud networking, security, and infrastructure automation at scale.
 
 I build and secure the core systems that other teams depend on. Multi-account architecture across AWS, advanced serverless governance with Step Functions and Lambda, and scalable GitOps infrastructure. The goal is to keep enterprise systems predictable and cost-optimised: recently designed a self-scaling GitLab CI execution plane with GitLab AutoScaler and a Docker executor, leveraging AWS Spot Instances for Worker nodes, which cut compute costs by 65%.
 
@@ -28,13 +28,3 @@ Building communities matters to me as much as building the platform. I run a Dev
 | **[WordPress GitLab Pipeline](https://gitlab.com/seunayolu/wordpress-pipeline)** | End-to-end automated CI/CD pipeline for scalable WordPress deployments on AWS. | `GitLab CI` `AWS` |
 
 ---
-
----
-
-## 📊 GitHub Stats
-![Oluwaseun's GitHub stats](https://github-readme-stats.vercel.app/api?username=seunayolu&show_icons=true&theme=radical)
-
----
-<p align="center">
-  <i>"Transforming Infrastructure through Automation & Cloud Governance | Instructor & Content Creator."</i>
-</p>
