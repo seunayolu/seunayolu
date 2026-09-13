@@ -1,8 +1,12 @@
-# Hi there! 👋 I'm Oluwaseun Alausa
+# Hello! I am Alausa Oluwaseun, a Principal Cloud Network and DevSecOps Engineer focused on high-availability cloud networking, security, and infrastructure automation at scale.
 
-I'm a **Principal Network & DevOps Engineer** based in Nigeria with over 8 years of experience in Information and Communication Technology. I specialize in **Cloud, DevOps, DevSecOps**, **Cloud Governance**, and **Networking**.
+I build and secure the core systems that other teams depend on. Multi-account architecture across AWS, advanced serverless governance with Step Functions and Lambda, and scalable GitOps infrastructure. The goal is to keep enterprise systems predictable and cost-optimised: recently designed a self-scaling GitLab CI execution plane with GitLab AutoScaler and a Docker executor, leveraging AWS Spot Instances for Worker nodes, which cut compute costs by 65%.
 
-Currently, I'm building **[TechOpsLabs](https://techopslabs.com)**—a consulting and training hub focused on bridging the gap between infrastructure and security.
+I enforce detective controls at scale, having deployed over 400 custom AWS Config rules using Terraform, AWS Lambda, AWS Rule Development Kit (RDK), and Python Boto3, because infrastructure stability requires adequate security and must be observable.
+
+Master’s in Computer Science. AWS Security Specialty, AWS Developer Associate, Terraform Associate, KCNA, and AWS AI Practitioner.
+
+Building communities matters to me as much as building the platform. I run a DevOps YouTube channel with 3.4k+ Subscribers and have published a hands-on DevOps Course on Udemy with a 4.8 rating, taken by students from 50 countries.
 
 <br />
 
@@ -24,34 +28,6 @@ Currently, I'm building **[TechOpsLabs](https://techopslabs.com)**—a consultin
 | **[WordPress GitLab Pipeline](https://gitlab.com/seunayolu/wordpress-pipeline)** | End-to-end automated CI/CD pipeline for scalable WordPress deployments on AWS. | `GitLab CI` `AWS` |
 
 ---
-
-## Technical Ecosystem
-
-### **Cloud & Infrastructure**
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat&logo=terraform&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-* **Compute & Serverless:** Lambda, Step Functions, EC2, EKS, EventBridge.
-* **IaC & Governance:** Terraform, CloudFormation, AWS RDK (Rule Development Kit), Organizations.
-
-### **CI/CD & GitOps**
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232088FF.svg?style=flat&logo=github-actions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat&logo=gitlab&logoColor=white) ![ArgoCD](https://img.shields.io/badge/ArgoCD-FFA600?style=flat&logo=Argo-CD&logoColor=white)
-* Advanced pipeline automation and GitOps workflows for seamless application delivery.
-
-### **Networking & Security (DevSecOps)**
-![MikroTik](https://img.shields.io/badge/MikroTik-EE1F25?style=flat&logo=MikroTik&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat&logo=SonarQube&logoColor=white)
-* **Connectivity:** Transit Gateway, Direct Connect, Route53, VPN, MikroTik, VoIP (Grandstream).
-* **Security:** GuardDuty, Amazon Inspector, AWS Config, SonarQube, Gitleaks, Policy as Code.
-
-### **Observability & Scripting**
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=flat&logo=grafana&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Bash](https://img.shields.io/badge/shell_script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)
-* **Monitoring:** CloudWatch, CloudTrail, Prometheus, Grafana, PRTG (SNMP v3).
-* **Automation:** Python, Bash, and YAML.
-
----
-
-## ✍️ Latest Blog Posts
-* [The Evolution of Docker: Past, Present, and Future](https://seunayolu.hashnode.dev/the-evolution-of-docker-past-present-and-future)
-* [Deploying WordPress on AWS Using a Three-Tier Architecture](https://seunayolu.hashnode.dev/deploying-wordpress-on-aws-using-a-three-tier-architecture)
-* [Enhancing CI/CD Pipelines with Docker](https://seunayolu.hashnode.dev/enhancing-cicd-pipelines-with-docker-key-benefits-and-insights)
 
 ---
 
